@@ -1,0 +1,1 @@
+#diretorio principal do sistema, como o agente pensa, armazena e decide
