@@ -1,0 +1,1 @@
+# arquivos gerados durante o uso do sistema
