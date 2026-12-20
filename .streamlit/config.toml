@@ -1,8 +1,39 @@
+[client]
+# Esconde o botão "Deploy" e as opções de desenvolvedor do menu
+toolbarMode = "viewer"
 
+[browser]
+gatherUsageStats = false
+
+# Cores e formas comuns aos dois temas.
+# Sem "base" aqui, o usuário pode alternar entre claro e escuro
+# em ⋮ > Settings.
 [theme]
-base = "light"
 primaryColor = "#087F73"
+font = "sans serif"
+baseRadius = "0.75rem"
+
+[theme.light]
 backgroundColor = "#F8FAFC"
 secondaryBackgroundColor = "#ECF2F5"
 textColor = "#162B3B"
-font = "sans serif"
+borderColor = "#DCE5EA"
+
+[theme.light.sidebar]
+backgroundColor = "#0B3D3A"
+secondaryBackgroundColor = "#13514C"
+textColor = "#E8F3F1"
+borderColor = "#1E6660"
+
+[theme.dark]
+primaryColor = "#14B8A6"
+backgroundColor = "#0E1A1F"
+secondaryBackgroundColor = "#17262D"
+textColor = "#E6EEF2"
+borderColor = "#26383F"
+
+[theme.dark.sidebar]
+backgroundColor = "#08292A"
+secondaryBackgroundColor = "#0F3B39"
+textColor = "#E8F3F1"
+borderColor = "#1E5A55"
