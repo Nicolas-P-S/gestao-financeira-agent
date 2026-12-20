@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 110" width="160" height="110">
+  <!-- Editar/excluir vazio: documento com lápis e lixeira -->
+  <ellipse cx="80" cy="100" rx="58" ry="6" fill="#087F73" opacity=".08"/>
+  <rect x="38" y="14" width="64" height="80" rx="10" fill="#FFFFFF" stroke="#CFE3E0" stroke-width="2"/>
+  <rect x="50" y="28" width="30" height="5" rx="2.5" fill="#99E1D6"/>
+  <rect x="50" y="42" width="40" height="4" rx="2" fill="#E2ECEF"/>
+  <rect x="50" y="54" width="32" height="4" rx="2" fill="#E2ECEF"/>
+  <rect x="50" y="66" width="36" height="4" rx="2" fill="#E2ECEF"/>
+  <!-- lápis -->
+  <g transform="rotate(40 112 56)">
+    <rect x="104" y="22" width="14" height="54" rx="3" fill="#087F73"/>
+    <rect x="104" y="22" width="14" height="10" rx="3" fill="#F59E0B"/>
+    <path d="M104 76 L118 76 L111 90 Z" fill="#FDE68A"/>
+    <path d="M108.5 85 L113.5 85 L111 90 Z" fill="#162B3B"/>
+  </g>
+  <!-- lixeira -->
+  <g transform="translate(20 66)">
+    <rect x="2" y="6" width="18" height="20" rx="3" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+    <rect x="0" y="2" width="22" height="4" rx="2" fill="#DC2626"/>
+    <rect x="8" y="-1" width="6" height="3" rx="1.5" fill="#DC2626"/>
+    <line x1="8" y1="11" x2="8" y2="21" stroke="#DC2626" stroke-width="2" stroke-linecap="round"/>
+    <line x1="14" y1="11" x2="14" y2="21" stroke="#DC2626" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <path d="M118 18 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2z" fill="#F59E0B" opacity=".8"/>
+</svg>
