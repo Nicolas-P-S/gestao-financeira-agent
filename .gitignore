@@ -1,3 +1,5 @@
 __pycache__
 .deepeval
 .pytest_cache
+/data/estado_financeiro.json
+/.venv/
