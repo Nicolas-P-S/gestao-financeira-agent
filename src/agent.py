@@ -64,7 +64,7 @@ class AgenteFinanceiro:
         if nova_despesa and historico_anterior:
             alerta_anomalia = detectar_anomalia(nova_despesa, historico_anterior)
 
-        recomendacao = gerar_recomendacao(avaliacao["saldo"], dividas)
+        recomendacao = gerar_recomendacao(avaliacao["saldo"], dividas, receita)
 
         return {
             "receita": receita,
